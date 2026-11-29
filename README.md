@@ -2,13 +2,17 @@
 
 DevBlog for our two projects in the XR Development course: a mobile AR application and an HMD VR application.
 
+## General
+
+1. [Blog #1: The What and Why of XR](General/blog-01-what-and-why-of-xr.md)
+
 ## AR Campus Navigation Assistant
 
 Repository: [XR-Course/AR-project](https://github.com/XR-Course/AR-project)
 
 1. [DevBlog #1: Getting Started with AR Campus Navigation](AR-proejct/devblog-01.md)
 2. [DevBlog #2: AR Guidance and User Interface](AR-proejct/devblog-02.md)
-3. [DevBlog #3: Map and Pathfinding](AR-proejct/AR-devblog-03.md)
+3. [DevBlog #3: Map and Pathfinding](AR-proejct/devblog-03.md)
 
 ## VR Fire Safety Training Simulator
 
