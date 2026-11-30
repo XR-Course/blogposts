@@ -21,3 +21,4 @@ Repository: [XR-Course/XR-project](https://github.com/XR-Course/XR-project)
 
 1. [DevBlog #1: Building the VR Fire Safety Environment](XR-project/xr-devblog-01.md)
 2. [DevBlog #2: Scenario Flow and Assessment](XR-project/xr-devblog-02.md)
+3. [DevBlog #3: UI/UX and User Feedback](XR-project/DevBlog-3-UI-UX-and-User-Feedback.md)
