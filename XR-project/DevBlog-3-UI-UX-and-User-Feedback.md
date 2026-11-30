@@ -67,7 +67,7 @@ This provides immediate visual feedback without requiring the user to manually c
 
 During testing I noticed that the initial placement of the tutorial panel was not ideal. I therefore adjusted its position to make it more visible when entering the VR enviroment.  
 
-![Testing the onboarding interface](vr-boarding-testing.png)
+![Testing the onboarding interface](vr-onboarding-testing.png)
 
 To integrate the onboarding with the existing scenario flow, I modified the `TrainingGuidance` class.
 
@@ -77,5 +77,33 @@ disappears and the original training interface becomes visible.
 This allowed me to integrate my functionality without modifying the existing scenario state machine or logic. 
 
 ## Testing
+
+I tested the onboarding system using a Meta Quest 3 headset, where I verified the individual exercises and the transition to the actual training interface. Furthermore I implemented six unit tests using NUnit and Unity Test Runner.
+
+The tests cover: 
+ - Initial state
+ - Valid and invalid state transitions
+ - Completion of the tutorial
+ - Reset functionality
+ - Event notifications
+
+![Onboarding unit test results](vr-onboarding-unit-tests.png)
+
+## Reflection and Next Steps
+
+This part of the project game me a better understanding of how important UI/UX is when developing VR applications.
+
+Even if the functionality works as intended, it does not necessarily mean that the user understands how to interact with it.
+
+By introducing practical exercises and immediate feedback, I aimed to make application more accessible to users with limited VR experience.
+
+
+
+
+
+
+
+
+
 
 
