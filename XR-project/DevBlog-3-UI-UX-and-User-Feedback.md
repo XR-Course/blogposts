@@ -7,7 +7,7 @@
 In the previous devblogs, we covered the environment, hazards, scenario flow and assessment. My focus was to improve the user experience and prepare
 the user for the actual fire safety training.
 
-When I first tested our application using a VR headset, I experienced some difficulties understanding the controls and interacting wwith objects in the environment.
+When I first tested our application using a VR headset, I experienced some difficulties understanding the controls and interacting with objects in the environment.
 This made me consider how someone with no previous VR experience would approach our application.
 
 I therefore decided to implement an interactive onboarding system, allowing the user to learn the basic VR controls before starting the actual training.
