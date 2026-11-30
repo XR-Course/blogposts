@@ -13,7 +13,6 @@ Repository: [XR-Course/AR-project](https://github.com/XR-Course/AR-project)
 1. [DevBlog #1: Getting Started with AR Campus Navigation](AR-proejct/devblog-01.md)
 2. [DevBlog #2: AR Guidance and User Interface](AR-proejct/devblog-02.md)
 3. [DevBlog #3: Map and Pathfinding](AR-proejct/devblog-03.md)
-4. [Devblog #4: Off-Route Detection and Automatic Rerouting](AR-proejct/devblog-04.md)
 
 ## VR Fire Safety Training Simulator
 
